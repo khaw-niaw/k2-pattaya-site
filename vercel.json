@@ -1,4 +1,6 @@
 {
+  "buildCommand": "node scripts/update-top-news.mjs",
+  "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
