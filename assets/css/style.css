@@ -245,3 +245,20 @@ body.p-privacy .prose li{margin:0 0 6px}
 .ckb-y:hover{border-color:var(--accent);opacity:.88}
 @media (max-width:640px){.ckb{flex-direction:column;align-items:stretch}.ckb-a{justify-content:flex-end}}
 @media (prefers-reduced-motion:reduce){.ckb{transition:none}}
+
+/* ===== 写真の切り抜き文字 SUMMIT（2026-12-17） ===== */
+.summit{position:relative;padding:110px 0 80px;overflow:hidden}
+.summit .nb{display:inline-block}
+.summit-art{display:block;width:100%;height:auto;margin-top:28px}
+.summit-art text{font-family:var(--font-display);font-weight:700}
+.summit-facts .facts{margin-top:56px}
+@media (min-width:768px){
+  .summit{padding:180px 0 120px}
+  .summit-art{margin-top:56px}
+  .summit-facts .facts{margin-top:80px;grid-template-columns:1fr}
+}
+@media (min-width:1024px){
+  .summit-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px}
+  .summit-copy .body{margin:0}
+  .summit-facts .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
